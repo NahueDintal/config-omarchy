@@ -91,7 +91,7 @@ alias sy='shelp'
 alias pomodoro='cd ~/Estudio/scriptLinux/ && ./pomodoro.sh && cd /home/nahue/'
 alias mysqlup='cd /home/nahue/Estudio/podman/dbstack; podman pod rm dbstack; podman kube play --publish 3000:3000 dbstack.yml'
 alias mysqldown='podman pod stop dbstack'
-alias mvnrun='JAVA_TOOL_OPTIONS="-Dglass.gtk.uiScale=0.8" mvn javafx:run'
+alias mvnrun='mvn javafx:run'
 
 # ====================
 # FUNCIONES PERSONALES
