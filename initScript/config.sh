@@ -1,13 +1,12 @@
 #!/bin/bash
 
-
 sudo ufw status | grep "Status"
 
 echo -e ":: Verificación de UFW activo..."
 
 echo ":: Instalaciones"
 
-yes s | sudo pacman -S tree speedtest-cli kitty yazi jdk-openjdk lazygit lazydocker starship fastfetch
+yes s | sudo pacman -S tree speedtest-cli kitty yazi jdk-openjdk lazygit lazydocker starship fastfetch tldr lsd
 
 echo -e ":: Comienzo de script de configuración para Omarchy"
 
